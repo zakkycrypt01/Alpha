@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+
+# Environment variables
+.env
+config.json
+
+# IDEs
+.vscode/
+.idea/
+
+# System
+.DS_Store
