@@ -1,0 +1,11 @@
+{
+    "rpc_url": "https://mainnet.base.org",
+    "private_key": "YOUR_PRIVATE_KEY_HERE",
+    "wallet_address": "YOUR_WALLET_ADDRESS_HERE",
+    "bankr_webhook": "http://localhost:3000/trade", 
+    "apis": {
+        "basescan": "YOUR_BASESCAN_API_KEY",
+        "birdeye": "YOUR_BIRDEYE_API_KEY"
+    },
+    "simulation_mode": true
+}
